@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "TP-Link Archer C54",
+    "brand": "TP-Link",
+    "price": 2450,
+    "currency": "BDT",
+    "image": "https://raw.githubusercontent.com/Mezba-Morsalin/Images/main/img/archer-c54-01-500x500.jpg",
+    "type": "AC1200 Dual Band",
+    "description": "A budget-friendly dual-band router suitable for small homes with stable performance.",
+    "features": ["4 Antenna", "MU-MIMO", "Beamforming", "Parental Control"]
+  },
+  {
+    "id": 2,
+    "name": "Tenda AC7",
+    "brand": "Tenda",
+    "price": 2600,
+    "currency": "BDT",
+    "image": "https://raw.githubusercontent.com/Mezba-Morsalin/Images/main/img/ac7-01-500x500.webp",
+    "type": "AC1200 Dual Band",
+    "description": "High power router with strong signal coverage, ideal for medium-sized homes.",
+    "features": ["5 Antenna", "High Power Signal", "Beamforming", "Smart App Control"]
+  },
+  {
+    "id": 3,
+    "name": "Totolink A3002R V4",
+    "brand": "Totolink",
+    "price": 2800,
+    "currency": "BDT",
+    "image": "https://raw.githubusercontent.com/Mezba-Morsalin/Images/main/img/a3002r-v4-01-500x500.webp",
+    "type": "AC1200 Dual Band",
+    "description": "Reliable router with easy setup and good performance for daily internet usage.",
+    "features": ["4 Antenna", "MU-MIMO", "IPv6 Support", "Easy Setup"]
+  },
+  {
+    "id": 4,
+    "name": "Dahua AX15M",
+    "brand": "Dahua",
+    "price": 3500,
+    "currency": "BDT",
+    "image": "https://raw.githubusercontent.com/Mezba-Morsalin/Images/main/img/ax15m-01-500x500.webp",
+    "type": "WiFi 6 AX1500",
+    "description": "Entry-level WiFi 6 router with faster speed and improved device handling.",
+    "features": ["WiFi 6", "High Speed", "Dual Band", "Strong Coverage"]
+  },
+  {
+    "id": 5,
+    "name": "Mercusys MR80X",
+    "brand": "Mercusys",
+    "price": 4200,
+    "currency": "BDT",
+    "image": "https://raw.githubusercontent.com/Mezba-Morsalin/Images/main/img/mr80x-01-500x500.webp",
+    "type": "WiFi 6 AX3000",
+    "description": "High-speed WiFi 6 router with wide coverage and gigabit connectivity.",
+    "features": ["WiFi 6", "4 Antenna", "Gigabit Ports", "Wide Coverage"]
+  },
+  {
+    "id": 6,
+    "name": "Ruijie RG-EW3200GX Pro",
+    "brand": "Ruijie",
+    "price": 7500,
+    "currency": "BDT",
+    "image": "https://raw.githubusercontent.com/Mezba-Morsalin/Images/main/img/rg-ew3200gx-pro-01-500x500.webp",
+    "type": "WiFi 6 AX3200",
+    "description": "Premium performance router designed for gaming and heavy internet usage.",
+    "features": ["High Performance", "Gaming Ready", "Gigabit Speed", "Advanced Security"]
+  }
+]
